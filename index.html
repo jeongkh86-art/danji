@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>단지 리포트 — 실거래, 공시가격, 세금, 대출</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <h1 id="ttl">단지 리포트</h1>
+  <p id="sub">실거래 3년, 공시가격, 세금, 대출 한도 — 국토교통부 실거래 신고 기준</p>
+</header>
+<div class="wrap">
+  <div class="pick no-print">
+    <div class="row"><label>단지</label><div class="chips" id="pDanji"></div></div>
+    <div class="row" style="margin-top:6px"><label>평형</label><div class="chips" id="pPy"></div>
+      <label style="margin-left:8px">층</label><select id="pFl"><option value="">전체</option><option value="lo">저층 1~5층</option><option value="mid">중층 6~10층</option><option value="hi">고층 11층 이상</option></select></div>
+    <nav class="toc"><a href="#s-sum">한눈에</a><a href="#s-trade">실거래</a><a href="#s-price">공시가격</a><a href="#s-val">시가 추정</a><a href="#s-loan">대출 한도</a><a href="#s-sell">매도 세금</a><a href="#s-cmp">팔기 vs 증여</a><a href="#s-buy">매수 세금</a><a href="#s-hold">보유세</a><a href="#s-ask">매물 호가</a><a href="#s-src">가정·출처</a></nav>
+  </div>
+  <main id="app"><p class="note">불러오는 중…</p></main>
+  <div class="no-print" style="margin:18px 0"><button class="btn" id="bPdf">PDF로 저장</button> <span class="note">인쇄 창에서 「PDF로 저장」 선택 → 고객용 1~2장</span></div>
+  <footer class="foot">
+    <div id="agentLine"></div>
+    <div><b id="brand">단지 리포트</b></div>
+    <div>참고용 자료 — 국토교통부 실거래 신고 기준(신고 기한 30일), 공동주택가격은 국토교통부 공시(브이월드), 세금, 대출 숫자는 입력값과 가정 기준 계산 결과. 실제 신고, 대출 심사 결과와 다를 수 있음. 세무, 대출 판단은 전문가 확인 필수.</div>
+    <div id="dataDate"></div>
+  </footer>
+</div>
+<script src="engine/cgt.js"></script>
+<script src="engine/htx.js"></script>
+<script src="engine/acq.js"></script>
+<script src="engine/jbs.js"></script>
+<script src="engine/igt.js"></script>
+<script src="engine/cit.js"></script>
+<script src="engine/igtc.js"></script>
+<script src="engine/loan.js"></script>
+<script src="calc.js"></script>
+<script src="xlsx-read.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
